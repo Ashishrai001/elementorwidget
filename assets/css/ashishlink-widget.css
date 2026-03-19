@@ -1,0 +1,16 @@
+/* AshishLink Widget CSS */
+
+.ashishlink-button {
+	display: inline-block;
+	background: linear-gradient(90deg, #273c93 0%, #19a29d 100%);
+	color: #fff;
+	padding: 10px 20px;
+	border-radius: 5px;
+	text-decoration: none;
+	font-size: 14px;
+	transition: background 0.3s ease;
+}
+
+.ashishlink-button:hover {
+	background: linear-gradient(90deg, #19a29d 0%, #273c93 100%);
+}
